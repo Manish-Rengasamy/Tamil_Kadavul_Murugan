@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Member Dashboard | தமிழ் கடவுள் முருகன்</title>
+    <meta name="description" content="உறுப்பினர் பலகை, கட்டுரை நிலை, வரைவு மேலாண்மை மற்றும் சமர்ப்பிப்புகள்." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="container topbar">
+          <a href="index.html" class="brand"><span class="brand-mark">☼</span><span>தமிழ் கடவுள் முருகன்</span></a>
+          <button class="menu-toggle" aria-label="Open menu">☰</button>
+          <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="articles.html">Articles</a>
+            <a href="temples.html">Temples</a>
+            <a href="shop.html">Shop</a>
+            <a href="membership.html">Membership</a>
+            <a href="admin-dashboard.html">Admin</a>
+            <a class="nav-cta" href="login.html">Login</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container">
+            <div class="breadcrumbs">Home / Member Dashboard</div>
+            <h1>Member Dashboard</h1>
+            <p>உங்கள் வரைவு, சமர்ப்பிக்கப்பட்ட கட்டுரைகள் மற்றும் நிலைகளை இங்கே நிர்வகிக்கவும்.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="table-wrap form-card">
+              <table>
+                <thead>
+                  <tr><th>Title</th><th>Status</th><th>Category</th><th>Action</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>என் முதல் கட்டுரை</td><td><span class="status-badge status-pending">Pending</span></td><td>பக்தி கதைகள்</td><td><a class="card-link" href="article-detail.html">Edit</a></td></tr>
+                  <tr><td>முருகன் வழிபாடுகள்</td><td><span class="status-badge status-draft">Draft</span></td><td>தமிழ் ஆன்மீகம்</td><td><a class="card-link" href="article-detail.html">Edit</a></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container footer-grid">
+          <div>
+            <h4>தமிழ் கடவுள் முருகன்</h4>
+            <p>முருகனை மையமாகக் கொண்டு தமிழ் ஆன்மீகத்தை நேர்த்தியாகவும், நவீனமாகவும், அணுகக்கூடியதாகவும் கொண்டு வரும் தளம்.</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <p><a href="articles.html">Articles</a></p>
+            <p><a href="temples.html">Temples</a></p>
+            <p><a href="shop.html">Shop</a></p>
+          </div>
+          <div>
+            <h4>Company</h4>
+            <p><a href="about.html">About Us</a></p>
+            <p><a href="contact.html">Contact</a></p>
+            <p><a href="privacy-policy.html">Privacy Policy</a></p>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

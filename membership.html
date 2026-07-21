@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Membership | தமிழ் கடவுள் முருகன்</title>
+    <meta name="description" content="உறுப்பினர் திட்டம், கூப்பன் குறியீடு மற்றும் ஒரு மாதத்திற்கான ₹1 திட்டம்." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="container topbar">
+          <a href="index.html" class="brand"><span class="brand-mark">☼</span><span>தமிழ் கடவுள் முருகன்</span></a>
+          <button class="menu-toggle" aria-label="Open menu">☰</button>
+          <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="articles.html">Articles</a>
+            <a href="temples.html">Temples</a>
+            <a href="shop.html">Shop</a>
+            <a class="active" href="membership.html">Membership</a>
+            <a href="admin-dashboard.html">Admin</a>
+            <a class="nav-cta" href="login.html">Login</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container">
+            <div class="breadcrumbs">Home / Membership</div>
+            <h1>Membership</h1>
+            <p>₹1/மாதம் உறுப்பினர் திட்டம், அல்லது செல்லுபடியாகும் கூப்பன் குறியீட்டைப் பயன்படுத்தி இலவசமாக செயல்படுத்தவும்.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container card-grid cols-2">
+            <div class="form-card">
+              <h3>Membership Plan</h3>
+              <p>எழுத்தாளர்கள், உறுப்பினர்கள் மற்றும் பக்தர்கள் தங்கள் கட்டுரைகளை சமர்ப்பிக்கவும், நிலை பார்க்கவும், மாதந்தோறும் புதுப்பிக்கவும் முடியும்.</p>
+              <ul>
+                <li>கட்டுரைகள் சமர்ப்பித்தல்</li>
+                <li>வரைவு சேமித்தல்</li>
+                <li>நிலையைப் பார்ப்பது</li>
+                <li>முழுப் பயன்பாட்டிற்கான அணுகல்</li>
+              </ul>
+            </div>
+            <div class="form-card">
+              <h3>Enter Coupon</h3>
+              <form data-coupon-form>
+                <div class="form-grid">
+                  <input type="text" name="coupon" placeholder="கூப்பன் குறியீடு" required />
+                  <button class="btn btn-primary" type="submit">Activate</button>
+                </div>
+              </form>
+              <p data-coupon-message style="margin-top:0.8rem; color:var(--blue);"></p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="container footer-grid">
+          <div>
+            <h4>தமிழ் கடவுள் முருகன்</h4>
+            <p>முருகனை மையமாகக் கொண்டு தமிழ் ஆன்மீகத்தை நேர்த்தியாகவும், நவீனமாகவும், அணுகக்கூடியதாகவும் கொண்டு வரும் தளம்.</p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <p><a href="articles.html">Articles</a></p>
+            <p><a href="temples.html">Temples</a></p>
+            <p><a href="shop.html">Shop</a></p>
+          </div>
+          <div>
+            <h4>Company</h4>
+            <p><a href="about.html">About Us</a></p>
+            <p><a href="contact.html">Contact</a></p>
+            <p><a href="privacy-policy.html">Privacy Policy</a></p>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
