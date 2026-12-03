@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="{{ .Language.Lang }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ .Site.Title }}</title>
+<meta name="description" content="{{ .Description | default .Site.Title }}"><link rel="canonical" href="{{ .Permalink }}">
+{{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" title="RSS" href="{{ .Permalink }}">{{ end }}
+<link rel="stylesheet" href="{{ "site.css" | relURL }}"></head><body>
+<a class="skip" href="#main">Skip to content</a><div class="ticker"><time id="ist-date"></time><span>{{ if eq .Language.Lang "ta" }}கட்டுரை போட்டி{{ else if eq .Language.Lang "hi" }}लेख प्रतियोगिता{{ else }}Writing contest{{ end }}</span></div>
+<header><a class="brand" href="{{ .Site.Home.RelPermalink }}"><svg aria-hidden="true" viewBox="0 0 36 62" width="29" height="50"><path d="M18 2C17 15 1 21 4 34c2 10 12 12 13 15v11h2V49c1-3 11-5 13-15C35 21 19 15 18 2Z" fill="currentColor"/><path d="M9 30h18M10 34h16M12 38h12" stroke="#242339" stroke-width="1.5"/></svg><span>{{ .Site.Title }}</span></a>
+<nav aria-label="Pages">{{ range slice "news" "articles" "temples" "festivals" "devotion" }}{{ with $.Site.GetPage . }}<a href="{{ .RelPermalink }}" {{ if eq $.RelPermalink .RelPermalink }}aria-current="page"{{ end }}>{{ .Title }}</a>{{ end }}{{ end }}</nav>
+<nav class="langs" aria-label="Languages">{{ range .AllTranslations }}<a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" {{ if eq $.Language.Lang .Language.Lang }}aria-current="true"{{ end }}>{{ .Language.Label }}</a>{{ end }}</nav></header>
+<main id="main">{{ block "main" . }}{{ end }}</main><footer><p>{{ .Site.Title }} · {{ with .Site.GetPage "about" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }} · <a href="{{ with .Site.Home.OutputFormats.Get "RSS" }}{{ .RelPermalink }}{{ end }}">RSS</a></p></footer>
+<script src="{{ "clock.js" | relURL }}" defer></script></body></html>

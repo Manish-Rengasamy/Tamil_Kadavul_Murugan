@@ -1,0 +1,25 @@
+baseURL = 'https://tamil-kadavul-murugan.example/'
+title = 'தமிழ் கடவுள் முருகன்'
+defaultContentLanguage = 'ta'
+timeZone = 'Asia/Kolkata'
+disableKinds = ['taxonomy','term']
+[outputs]
+  home = ['HTML','RSS']
+  section = ['HTML','RSS']
+  page = ['HTML']
+[languages.ta]
+  label = 'தமிழ்'
+  locale = 'ta-IN'
+  weight = 1
+[languages.en]
+  label = 'English'
+  locale = 'en-IN'
+  title = 'Tamil Kadavul Murugan'
+  weight = 2
+[languages.hi]
+  label = 'हिन्दी'
+  locale = 'hi-IN'
+  title = 'तमिल कडवुल मुरुगन'
+  weight = 3
+[markup.goldmark.renderer]
+  unsafe = false

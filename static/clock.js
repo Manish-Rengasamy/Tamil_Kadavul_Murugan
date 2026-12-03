@@ -1,0 +1,1 @@
+const clock = document.querySelector('#ist-date'); if (clock) { const f = new Intl.DateTimeFormat(document.documentElement.lang, { dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Kolkata' }); function tick(){ const now = new Date(); clock.dateTime = now.toISOString(); clock.textContent = f.format(now) + ' IST'; } tick(); setInterval(tick, 15000); }
